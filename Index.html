@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+ <head>
+    <meta charset="UTF-8">
+    <title> Primeiro Programa! </title>
+    <link rel="stylesheet" href="style.css">
+ </head>
+
+  <body>
+        <div class="principal">
+        <h1> Barbearia Santos </h1>
+        <img id="banner" src="banner.barbearia.jpg">
+        <h2> A melhor da região!</h2>
+        <p> O cabelo é a moldura do rosto, cuide bem dele! <br>
+        Nossa barbearia, localizada no centro da cidade, ao lado da Lojas Multiloja, pretende atender a todos os requisitos dos nossos clientes, fazendo-os sairem satisfeitos <br>
+        com os nossos serviços. A Barbearia Santos contém excelentes profissionais especializados na área onde estão dispostos a não apenas cortar seu cabelo e fazer sua barba, <br>
+        mas também, aumentar a sua auto-estima e se sentir melhor consigo mesmo! </p>
+        </div>
+
+        <div class="secundaria">
+       <h3 class= "titulo-centralizado">Benefícios</h3> 
+        <ul>
+            <li class= "itens"> Atendimento aos Clientes</li>
+            <li class="itens"> Espaço Diferenciado</li>
+            <li class="itens"> Profissionais Qualificados</li> 
+            <li class="itens"> Ótima Localização</li> 
+        </ul>
+         
+        <img id="beneficios" src="beneficios,barbearia.jpg">
+
+        <div class="agendamento">
+            <h3 class="titulo-centralizado">Agende seu Horário</h3>
+            <form id="form-agendamento">
+                <label for="data">Selecione a Data:</label>
+                <input type="date" id="data" name="data" required>
+            
+                <label for="hora">Selecione a Hora:</label>
+                <input type="time" id="hora" name="hora" required>
+            
+                <button type="submit" id="agendar">Agendar</button>
+           </form>
+           <p id="mensagem-sucesso" style="display: none;"> Horário agendado com sucesso </p>
+           
+        </div>
+        <script src="script.js"></script>
+        
+    </body>
+
+</html>
